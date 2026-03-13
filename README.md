@@ -1,6 +1,3 @@
-# CheckProcces
-<<<<<<< HEAD
-
 Minimalist Windows desktop process watcher in a compact technical style. The MVP is built as a transparent monitor: it uses standard Windows APIs, shows data progressively, and explicitly reports when telemetry is unavailable without audit or ETW.
 
 ## Safety boundary
@@ -125,5 +122,3 @@ Desktop output:
 src/CheckProcces.Desktop/bin/Debug/net8.0-windows/CheckProcces.Desktop.exe
 ```
 =======
-Check Process - минималистичный монитор процессов Windows для тех, кто ценит прозрачность вместо магии
->>>>>>> 89def531f0d480430268be24038d81743cda2a1b
