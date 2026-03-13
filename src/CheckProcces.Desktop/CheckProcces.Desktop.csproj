@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj-publish\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CheckProcces.Core\CheckProcces.Core.csproj" />
+    <ProjectReference Include="..\CheckProcces.Infrastructure\CheckProcces.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

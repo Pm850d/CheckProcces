@@ -1,0 +1,9 @@
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\bin\Release\net8.0-windows\CheckProcces.Core.deps.json
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\bin\Release\net8.0-windows\CheckProcces.Core.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\CheckProcces.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\CheckProcces.Core.AssemblyInfoInputs.cache
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\CheckProcces.Core.AssemblyInfo.cs
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\CheckProcces.Core.csproj.CoreCompileInputs.cache
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\CheckProcces.Core.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\refint\CheckProcces.Core.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Core\obj\Release\net8.0-windows\ref\CheckProcces.Core.dll

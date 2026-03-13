@@ -1,0 +1,2 @@
+D:\NeiroGovna\CheckProcces\publish\win-x64\CheckProcces.Core.pdb
+D:\NeiroGovna\CheckProcces\publish\win-x64\CheckProcces.Desktop.exe

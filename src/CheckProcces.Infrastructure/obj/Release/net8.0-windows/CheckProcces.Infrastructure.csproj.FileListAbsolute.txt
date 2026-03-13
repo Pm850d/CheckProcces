@@ -1,0 +1,13 @@
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\bin\Release\net8.0-windows\CheckProcces.Infrastructure.deps.json
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\bin\Release\net8.0-windows\CheckProcces.Infrastructure.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\bin\Release\net8.0-windows\CheckProcces.Core.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\bin\Release\net8.0-windows\CheckProcces.Core.pdb
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckProcces.Infrastructure.csproj.AssemblyReference.cache
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckProcces.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckProcces.Infrastructure.AssemblyInfoInputs.cache
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckProcces.Infrastructure.AssemblyInfo.cs
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckProcces.Infrastructure.csproj.CoreCompileInputs.cache
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckPro.84E588A6.Up2Date
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\CheckProcces.Infrastructure.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\refint\CheckProcces.Infrastructure.dll
+D:\NeiroGovna\CheckProcces\src\CheckProcces.Infrastructure\obj\Release\net8.0-windows\ref\CheckProcces.Infrastructure.dll
